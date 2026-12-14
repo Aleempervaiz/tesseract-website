@@ -1,33 +1,33 @@
 TESSERACT SOLUTIONS WEBSITE
 
-Correct repository name: tesseract-website
-GitHub account: Aleempervaiz
+This is the complete static website package for the GitHub repository:
+Aleempervaiz/tesseract-website
 
-UPLOAD THESE ITEMS TO THE REPOSITORY ROOT:
-- index.html
-- style.css
-- assets/ (upload the entire folder, including all four image files)
+FILES
+- index.html: website content
+- style.css: website styling
+- assets/: all image and logo files used by the website
 
-The assets folder contains:
-- ebay.svg
-- amazon.svg
-- shopify.svg
-- tesseract-team-office.png
+IMPORTANT UPLOAD INSTRUCTIONS
+1. Keep index.html and style.css in the repository root.
+2. Upload the entire assets folder to the repository root. Do not upload only the files inside it without the folder.
+3. The final repository structure must be:
 
-START FROM SCRATCH:
-1. On GitHub, create a PUBLIC repository named exactly: tesseract-website
-2. On the empty repository page, choose Add file > Upload files.
-3. Upload index.html and style.css.
-4. Upload the assets folder with its contents. If folder upload is unavailable, create assets/ and upload all four files into it.
-5. Commit the upload to the main branch.
-6. Open Settings > Pages.
-7. Under Build and deployment, choose Deploy from a branch.
-8. Choose main and /(root), then Save.
-9. Wait for GitHub Pages to finish deploying.
+   index.html
+   style.css
+   README.txt
+   assets/
+     amazon.svg
+     ebay.svg
+     shopify.svg
+     tesseract-team-office.png
 
-IMPORTANT DOMAIN NOTE:
-Do not enter aleempervaiz.com as the custom domain for this repository.
-Do not edit the personal repository aleempervaiz.github.io or its DNS records.
-When ready to connect the company's own domain, configure it separately on this repository and then update only the company's DNS records.
+4. In Settings > Pages, choose Deploy from a branch, branch main, folder /(root).
+5. Commit changes and wait for GitHub Pages to finish deploying.
 
-The site includes eBay, Amazon and Shopify logo artwork and a South Asian office team image photographed from behind, with faces not visible.
+The website uses relative asset paths beginning with ./assets/ so the images work on a GitHub Pages project URL such as:
+https://aleempervaiz.github.io/tesseract-website/
+
+If images do not appear, check that the folder is named exactly "assets" (lowercase), that all four filenames match exactly, and that the files are committed to the repository.
+
+The company website uses a separate charcoal, cobalt-blue and light-grey visual identity to distinguish it from the personal website.
